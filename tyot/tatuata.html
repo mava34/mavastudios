@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mava Studios — Tatuata. WordPress-sivusto tatuointistudiolle Helsingin Viiskulmassa: artistiesittelyt, kuvaportfoliot ja ajanvaraus.">
+  <title>Tatuata — Mava Studios</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..60,700;12..60,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/case.css">
+</head>
+<body>
+
+<!-- ============================================================
+     HEADER
+     ============================================================ -->
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+
+    <a href="../index.html" class="wordmark" aria-label="Mava Studios — etusivulle">
+      <span class="wordmark-dot" aria-hidden="true"></span>
+      Mava Studios
+    </a>
+
+    <nav class="desktop-nav" aria-label="Päänavigaatio">
+      <ul>
+        <li class="nav-has-dropdown" id="nav-palvelut">
+          <button class="nav-dropdown-trigger"
+                  aria-expanded="false" aria-haspopup="menu" id="palvelut-btn">
+            Palvelut
+            <svg class="chevron" width="13" height="13" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                 stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="nav-dropdown" role="menu" aria-labelledby="palvelut-btn">
+            <a href="../palvelut/verkkosivut.html" role="menuitem" class="dropdown-item">
+              <span class="dropdown-item-title">Verkkosivut</span>
+              <span class="dropdown-item-desc">Kotisivut ja WordPress-sivustot</span>
+            </a>
+            <a href="../palvelut/verkkokauppa.html" role="menuitem" class="dropdown-item">
+              <span class="dropdown-item-title">Verkkokauppa</span>
+              <span class="dropdown-item-desc">Shopify-verkkokaupat myyntiin</span>
+            </a>
+          </div>
+        </li>
+        <li><a href="../index.html#tyot" class="nav-active" aria-current="page">Työt</a></li>
+        <li><a href="../index.html#prosessi">Prosessi</a></li>
+        <li><a href="../index.html#hinnoittelu">Hinnoittelu</a></li>
+        <li><a href="../index.html#yhteystiedot" class="nav-cta">Ota yhteyttä</a></li>
+      </ul>
+    </nav>
+
+    <button class="hamburger" id="hamburger"
+            aria-label="Avaa valikko" aria-expanded="false" aria-controls="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu" hidden role="dialog" aria-modal="true" aria-label="Valikko">
+  <button class="mobile-close" id="mobile-close" aria-label="Sulje valikko">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+      <path d="M18 6L6 18M6 6l12 12"/>
+    </svg>
+  </button>
+  <nav>
+    <ul>
+      <li><a href="../index.html#palvelut"     class="mobile-link">Palvelut</a></li>
+      <li><a href="../index.html#tyot"         class="mobile-link">Työt</a></li>
+      <li><a href="../index.html#prosessi"     class="mobile-link">Prosessi</a></li>
+      <li><a href="../index.html#hinnoittelu"  class="mobile-link">Hinnoittelu</a></li>
+      <li><a href="../index.html#yhteystiedot" class="mobile-link">Ota yhteyttä</a></li>
+    </ul>
+  </nav>
+  <a href="mailto:mavastudiosinfo@gmail.com" class="mobile-email">mavastudiosinfo@gmail.com</a>
+</div>
+
+
+<main>
+
+<!-- ============================================================
+     CASE HERO
+     ============================================================ -->
+<section class="hero case-hero" id="hero">
+  <div class="container hero-inner">
+
+    <div class="hero-text">
+      <a href="../index.html#tyot" class="case-back">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"/>
+        </svg>
+        Kaikki työt
+      </a>
+      <p class="eyebrow">Referenssi · Tatuointistudio</p>
+      <h1 class="hero-headline">Tatuata</h1>
+      <p class="case-lead">
+        WordPress-sivusto tatuointistudiolle Helsingin Viiskulmassa —
+        artistiportfoliot, näyttävät kuvakokoelmat ja integroitu ajanvarausjärjestelmä
+        yhdessä paikassa.
+      </p>
+      <div class="case-hero-actions">
+        <!-- MUOKKAA: lisää linkki kun sivusto on julkinen -->
+        <span class="btn btn-ghost btn-lg" style="cursor:default;opacity:.5">
+          Tulossa pian
+        </span>
+        <a href="../index.html#yhteystiedot" class="btn btn-ghost btn-lg">Pyydä tarjous</a>
+      </div>
+    </div>
+
+    <!-- SPEC PANEL -->
+    <div class="spec-panel-wrap reveal">
+      <div class="spec-panel">
+        <div class="spec-header">// PROJEKTI</div>
+        <dl class="spec-list">
+          <div class="spec-row">
+            <dt>Asiakas</dt>
+            <dd>Tatuata</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Toimiala</dt>
+            <dd>Tatuointistudio</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Tyyppi</dt>
+            <dd>WordPress-sivusto</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Teknologiat</dt>
+            <dd>WordPress · PHP</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Vuosi</dt>
+            <dd>2026</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Status</dt>
+            <!-- MUOKKAA: vaihda "Live" + linkki kun sivusto julkaistu -->
+            <dd>Tulossa</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     BROWSER MOCKUP
+     ============================================================ -->
+<section class="section case-mockup-section section-paper">
+  <div class="container">
+    <div class="browser-mockup reveal">
+      <div class="browser-chrome">
+        <div class="browser-dots">
+          <span class="browser-dot browser-dot--red"></span>
+          <span class="browser-dot browser-dot--yellow"></span>
+          <span class="browser-dot browser-dot--green"></span>
+        </div>
+        <!-- MUOKKAA: päivitä URL kun sivusto on julkinen -->
+        <div class="browser-url">tatuata.fi</div>
+      </div>
+      <div class="browser-viewport">
+        <!--
+          LISÄÄ KUVAKAAPPAUS:
+          1. Ota koko sivun kuvakaappaus Tatuata-sivustosta kun se on julkinen
+          2. Tallenna: ../assets/tatuata-screen.jpg  (JPG 85 %, max 500 kt)
+          3. Korvaa .browser-placeholder tällä:
+             <img src="../assets/tatuata-screen.jpg" alt="Tatuata tatuointistudio -sivusto">
+          4. Poista .browser-placeholder-div kokonaan
+        -->
+        <div class="browser-placeholder">
+          <span class="browser-placeholder-name">Tatuata</span>
+          <span class="browser-placeholder-hint">assets/tatuata-screen.jpg</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     HAASTE / RATKAISU / LOPPUTULOS
+     ============================================================ -->
+<section class="section">
+  <div class="container">
+
+    <div class="section-header reveal">
+      <p class="eyebrow">Projektin kulku</p>
+      <h2>Haaste, ratkaisu ja lopputulos</h2>
+    </div>
+
+    <div class="csr-grid">
+
+      <div class="csr-card reveal" style="--delay:.04s">
+        <div class="csr-num">01 — Haaste</div>
+        <h3>Erottuva visuaalinen identiteetti kilpailluilla markkinoilla</h3>
+        <p>
+          Tatuata avasi toimipisteen Helsingin Viiskulmaan — alueelle, jossa on jo vahvoja
+          tatuointistudioita. Haasteena oli rakentaa sivusto, joka esittelee jokaisen artistin
+          oman persoonallisen tyylin selkeästi ja erottuvasti. Gallerijärjestelmän täytyi olla
+          helposti päivitettävissä, jotta artistit voivat lisätä uusia töitä itse ilman teknistä
+          apua.
+        </p>
+      </div>
+
+      <div class="csr-card reveal" style="--delay:.1s">
+        <div class="csr-num">02 — Ratkaisu</div>
+        <h3>WordPress räätälöidyllä teema-arkkitehtuurilla</h3>
+        <p>
+          Valitsimme WordPressin sen sisällönhallintaominaisuuksien vuoksi. Rakensimme
+          räätälöidyn teeman, jossa jokaisella artistilla on oma profiilinsa, biografiansa ja
+          henkilökohtainen galleriansa. Ajanvarausjärjestelmä integroitiin suoraan sivulle:
+          asiakas voi valita artistin, tutustua portfolioon ja varata ajan — kaikki samassa
+          paikassa, ilman ulkoisia linkkejä.
+        </p>
+      </div>
+
+      <div class="csr-card reveal" style="--delay:.16s">
+        <div class="csr-num">03 — Lopputulos</div>
+        <h3>Oma ääni jokaiselle artistille, yhtenäinen brändi studiolle</h3>
+        <p>
+          Studio sai modernin verkkopresenssin, joka toimii sekä markkinointialustana että
+          ajanvaraustyökaluna. Artistit päivittävät omia gallerioitaan itsenäisesti WordPressin
+          hallintapaneelista — ei teknistä osaamista tarvita. Sivusto erottuu visuaalisesti
+          kilpailijoista ja tekee studiolle kunniaa myös Helsingin ulkopuolella.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Tilastot -->
+    <div class="stats-grid reveal" style="--delay:.22s">
+      <div class="stat-item">
+        <div class="stat-value">4</div>
+        <div class="stat-label">Artistia</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">WP</div>
+        <div class="stat-label">Alusta</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">Oma</div>
+        <div class="stat-label">Ajanvaraus</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SEURAAVA PROJEKTI
+     ============================================================ -->
+<section class="section section-dark case-next">
+  <div class="container case-next-inner">
+    <p class="case-next-label">Seuraava projekti</p>
+    <a href="jenni-alasuutari.html" class="case-next-link">Jenni Alasuutari</a>
+    <p class="case-next-sub">Hääkuvaaja · Portfoliosivusto</p>
+  </div>
+</section>
+
+</main>
+
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="../index.html" class="wordmark footer-wordmark" aria-label="Mava Studios etusivulle">
+      <span class="wordmark-dot" aria-hidden="true"></span>
+      Mava Studios
+    </a>
+    <p class="footer-copy">© 2026 Mava Studios · Helsinki</p>
+  </div>
+</footer>
+
+
+<script src="../js/main.js"></script>
+</body>
+</html>

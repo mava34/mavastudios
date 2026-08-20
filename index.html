@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mava Studios on helsinkiläinen verkkosivustudio. Rakennamme verkkosivustoja, verkkokauppoja ja WordPress-sivustoja suomalaisille pienyrityksille. Selkeä hinnoittelu, nopea toimitus.">
+  <title>Mava Studios — Verkkosivustudio Helsinki</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..60,700;12..60,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<!-- ============================================================
+     HEADER
+     ============================================================ -->
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+
+    <a href="#" class="wordmark" aria-label="Mava Studios — etusivulle">
+      <img src="assets/logo-mark.svg" class="wordmark-logo" alt="" aria-hidden="true" width="28" height="28">
+      Mava Studios
+    </a>
+
+    <nav class="desktop-nav" aria-label="Päänavigaatio">
+      <ul>
+        <li class="nav-has-dropdown" id="nav-palvelut">
+          <button class="nav-dropdown-trigger"
+                  aria-expanded="false" aria-haspopup="menu" id="palvelut-btn">
+            Palvelut
+            <svg class="chevron" width="13" height="13" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                 stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="nav-dropdown" role="menu" aria-labelledby="palvelut-btn">
+            <a href="palvelut/verkkosivut.html" role="menuitem" class="dropdown-item">
+              <span class="dropdown-item-title">Verkkosivut</span>
+              <span class="dropdown-item-desc">Kotisivut ja WordPress-sivustot</span>
+            </a>
+            <a href="palvelut/verkkokauppa.html" role="menuitem" class="dropdown-item">
+              <span class="dropdown-item-title">Verkkokauppa</span>
+              <span class="dropdown-item-desc">Shopify-verkkokaupat myyntiin</span>
+            </a>
+          </div>
+        </li>
+        <li><a href="#tyot">Työt</a></li>
+        <li><a href="#prosessi">Prosessi</a></li>
+        <li><a href="#hinnoittelu">Hinnoittelu</a></li>
+        <li><a href="#yhteystiedot" class="nav-cta">Ota yhteyttä</a></li>
+      </ul>
+    </nav>
+
+    <button class="hamburger" id="hamburger"
+            aria-label="Avaa valikko" aria-expanded="false" aria-controls="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu" hidden role="dialog" aria-modal="true" aria-label="Valikko">
+  <button class="mobile-close" id="mobile-close" aria-label="Sulje valikko">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+      <path d="M18 6L6 18M6 6l12 12"/>
+    </svg>
+  </button>
+  <nav>
+    <ul>
+      <li class="mobile-has-submenu">
+        <button class="mobile-submenu-trigger"
+                aria-expanded="false" aria-controls="mobile-palvelut">
+          Palvelut
+          <svg class="mobile-chevron" width="22" height="22" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </button>
+        <ul class="mobile-submenu" id="mobile-palvelut" hidden>
+          <li><a href="palvelut/verkkosivut.html" class="mobile-sublink">Verkkosivut</a></li>
+          <li><a href="palvelut/verkkokauppa.html" class="mobile-sublink">Verkkokauppa</a></li>
+        </ul>
+      </li>
+      <li><a href="#tyot"         class="mobile-link">Työt</a></li>
+      <li><a href="#prosessi"     class="mobile-link">Prosessi</a></li>
+      <li><a href="#hinnoittelu"  class="mobile-link">Hinnoittelu</a></li>
+      <li><a href="#yhteystiedot" class="mobile-link">Ota yhteyttä</a></li>
+    </ul>
+  </nav>
+  <a href="mailto:mavastudiosinfo@gmail.com" class="mobile-email">mavastudiosinfo@gmail.com</a>
+</div>
+
+
+<main>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="hero">
+  <div class="container hero-inner">
+
+    <div class="hero-text">
+      <p class="eyebrow">Verkkosivustudio · Helsinki</p>
+      <h1 class="hero-headline">
+        Verkkosivut, jotka näyttävät hyvältä —
+        ja <span class="c-blue">tuovat asiakkaita.</span>
+      </h1>
+      <p class="hero-sub">
+        Olemme Valtteri &amp; Max — kahden hengen studio, joka rakentaa
+        verkkosivustoja suomalaisille pienyrityksille. Ei turhaa byrokratiaa,
+        ei piilokustannuksia.
+      </p>
+      <div class="hero-ctas">
+        <a href="#yhteystiedot" class="btn btn-blue btn-lg">Pyydä maksuton tarjous</a>
+        <a href="#tyot"         class="btn btn-ghost btn-lg">Katso työt</a>
+      </div>
+    </div>
+
+    <!-- SPEC PANEL -->
+    <div class="spec-panel-wrap reveal">
+      <div class="spec-panel">
+        <div class="spec-header">// SPEC</div>
+        <dl class="spec-list">
+          <div class="spec-row">
+            <dt>Studio</dt>
+            <dd>Mava Studios</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Sijainti</dt>
+            <dd>Helsinki, FI</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Teknologiat</dt>
+            <dd>HTML · CSS · JS</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Toimitus</dt>
+            <!-- MUOKKAA: toimitusaika -->
+            <dd>2–4 viikkoa</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Ylläpito</dt>
+            <!-- MUOKKAA: hinta -->
+            <dd>29 €/kk</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     MARQUEE
+     ============================================================ -->
+<div class="marquee-section" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="marquee-inner">
+      <span class="mq-item">Kotisivut</span><span class="mq-sep">·</span>
+      <span class="mq-item">Verkkokaupat</span><span class="mq-sep">·</span>
+      <span class="mq-item">Ylläpito</span><span class="mq-sep">·</span>
+      <span class="mq-item">Mobiili ensin</span><span class="mq-sep">·</span>
+      <span class="mq-item">Google-näkyvyys</span><span class="mq-sep">·</span>
+      <span class="mq-item">Uniikki design</span><span class="mq-sep">·</span>
+      <span class="mq-item">Nopea toimitus</span><span class="mq-sep">·</span>
+      <span class="mq-item">Selkeä hinnoittelu</span><span class="mq-sep">·</span>
+      <!-- Duplicate for seamless loop -->
+      <span class="mq-item">Kotisivut</span><span class="mq-sep">·</span>
+      <span class="mq-item">Verkkokaupat</span><span class="mq-sep">·</span>
+      <span class="mq-item">Ylläpito</span><span class="mq-sep">·</span>
+      <span class="mq-item">Mobiili ensin</span><span class="mq-sep">·</span>
+      <span class="mq-item">Google-näkyvyys</span><span class="mq-sep">·</span>
+      <span class="mq-item">Uniikki design</span><span class="mq-sep">·</span>
+      <span class="mq-item">Nopea toimitus</span><span class="mq-sep">·</span>
+      <span class="mq-item">Selkeä hinnoittelu</span><span class="mq-sep">·</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- ============================================================
+     PALVELUT
+     ============================================================ -->
+<section class="section" id="palvelut">
+  <div class="container">
+
+    <div class="section-header reveal">
+      <p class="eyebrow">Mitä teemme</p>
+      <h2>Palvelut</h2>
+      <p class="section-sub">Rakennamme sen juuri sinulle — ei valmispohjia, ei kompromisseja.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="svc-card reveal" style="--delay:.04s">
+        <div class="svc-num">01</div>
+        <h3>Kotisivut palveluyrityksille</h3>
+        <p>Kampaamoille, hoitoloille, siivousfirmoille ja muille palvelualan yrityksille — sivut, jotka herättävät luottamuksen ensisilmäyksellä ja tuovat uusia asiakkaita.</p>
+        <span class="svc-tag">Palveluyritykset</span>
+      </div>
+
+      <div class="svc-card reveal" style="--delay:.1s">
+        <div class="svc-num">02</div>
+        <h3>WordPress-sivustot</h3>
+        <p>Helposti itse päivitettävät sivut yrityksille, joilla on jatkuvasti uutta kerrottavaa. Blogiartikkelit, uutiset ja palvelukuvaukset pysyvät tuoreina ilman koodiosaamista.</p>
+        <span class="svc-tag">Sisällönhallinta</span>
+      </div>
+
+      <div class="svc-card reveal" style="--delay:.16s">
+        <div class="svc-num">03</div>
+        <h3>Verkkokaupat</h3>
+        <p>Myy verkossa Shopify- tai WooCommerce-alustalla. Hoidamme teknisen toteutuksen, tuotekuvaukset ja maksuyhteydet — sinä keskityt tuotteisiin ja asiakkaisiin.</p>
+        <span class="svc-tag">Shopify · WooCommerce</span>
+      </div>
+
+      <div class="svc-card reveal" style="--delay:.22s">
+        <div class="svc-num">04</div>
+        <h3>Ylläpito &amp; kehitys</h3>
+        <p>Kuukausisopimuksella huolehdimme sivustosi päivityksistä, tietoturvasta ja pienistä kehitystarpeista. Ei enää huolta vanhentuneista liitännäisistä tai rikkinäisistä linkeistä.</p>
+        <span class="svc-tag">Kuukausisopimus</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     PROSESSI
+     ============================================================ -->
+<section class="section section-paper" id="prosessi">
+  <div class="container">
+
+    <div class="section-header reveal">
+      <p class="eyebrow">Miten se toimii</p>
+      <h2>Prosessi</h2>
+      <p class="section-sub">Viisi selkeää vaihetta ideasta valmiiseen sivustoon.</p>
+    </div>
+
+    <div class="process-grid">
+
+      <div class="process-step reveal" style="--delay:.04s">
+        <div class="step-num">01</div>
+        <h3>Kartoitus</h3>
+        <p>Ilmainen 30 min. puhelu. Selvitämme tarpeesi, kohderyhmäsi ja tavoitteesi.</p>
+      </div>
+
+      <div class="process-step reveal" style="--delay:.1s">
+        <div class="step-num">02</div>
+        <h3>Suunnittelu</h3>
+        <p>Luomme visuaalisen suunnitelman ja sivuston rakenteen. Iteroimme yhdessä ennen toteutusta.</p>
+      </div>
+
+      <div class="process-step reveal" style="--delay:.16s">
+        <div class="step-num">03</div>
+        <h3>Toteutus</h3>
+        <p>Rakennamme sovitun mukaisen sivuston. Läpinäkyvä viestintä koko projektin ajan.</p>
+      </div>
+
+      <div class="process-step reveal" style="--delay:.22s">
+        <div class="step-num">04</div>
+        <h3>Julkaisu</h3>
+        <p>Siirrämme sivuston valitsemallesi domainille. Testaamme jokaisen yksityiskohdan.</p>
+      </div>
+
+      <div class="process-step reveal" style="--delay:.28s">
+        <div class="step-num">05</div>
+        <h3>Ylläpito</h3>
+        <p>Kuukausisopimuksella sivusto pysyy tuoreena. Nopeat korjaukset kuuluvat pakettiin.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     TYÖT
+     ============================================================ -->
+<section class="section section-dark" id="tyot">
+  <div class="container">
+
+    <div class="section-header reveal">
+      <p class="eyebrow eyebrow--light">Referenssit</p>
+      <h2 class="c-light">Työt</h2>
+      <p class="section-sub c-dim">Projekteista voidaan puhua — ei vain lupauksia.</p>
+    </div>
+
+    <div class="works-grid">
+
+      <!-- Projekti 1: Cleava -->
+      <div class="work-card reveal">
+        <figure class="work-img" aria-label="Cleava Siivouspalvelut -sivuston kuvakaappaus">
+          <img src="assets/cleava.webp"
+               alt="Cleava Siivouspalvelut kotisivu"
+               loading="lazy">
+        </figure>
+        <div class="work-meta">
+          <div class="work-tags">
+            <span class="badge badge--live">Live</span>
+            <span class="work-tag">HTML/CSS/JS</span>
+            <span class="work-tag">EmailJS</span>
+          </div>
+          <h3>Cleava Siivouspalvelut</h3>
+          <p>Staattinen markkinointisivu siivouspalveluyritykselle. Yhteydenottolomake, lahjakorttitilaus ja EmailJS-integraatio.</p>
+          <a href="https://mava34.github.io/cleava/" target="_blank" rel="noopener" class="work-link">
+            Avaa sivusto
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+              <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Projekti 2: Tatuata -->
+      <div class="work-card reveal" style="--delay:.1s">
+        <figure class="work-img" aria-label="Tatuata-sivuston kuvakaappaus">
+          <!--
+            LISÄÄ KUVAKAAPPAUS:
+            1. Ota kuvakaappaus Tatuata-sivustosta kun se on julkinen
+            2. Tallenna: assets/tatuata.jpg  (suositeltu: 1200×750 px)
+            3. Korvaa .work-placeholder tällä:
+               <img src="assets/tatuata.jpg" alt="Tatuata tatuointistudio -sivusto">
+          -->
+          <div class="work-placeholder">
+            <span>assets/tatuata.jpg</span>
+          </div>
+        </figure>
+        <div class="work-meta">
+          <div class="work-tags">
+            <span class="work-tag">WordPress</span>
+            <span class="work-tag">Galleriat</span>
+          </div>
+          <h3>Tatuata</h3>
+          <p>WordPress-sivusto tatuointistudiolle Helsingin Viiskulmassa. Artistiesittelyt, kuvaportfoliot ja ajanvaraus.</p>
+          <!-- MUOKKAA: lisää linkki kun sivusto on julkinen -->
+          <span class="work-coming">Tulossa pian</span>
+        </div>
+      </div>
+
+      <!-- Projekti 3: Jensai -->
+      <div class="work-card reveal" style="--delay:.2s">
+        <figure class="work-img" aria-label="Jensai Skin &amp; Wellness -verkkokaupan kuvakaappaus">
+          <img src="assets/jensai.webp"
+               alt="Jensai Skin &amp; Wellness -verkkokaupan kuvitusta"
+               loading="lazy"
+               style="object-position: 50% 40%">
+        </figure>
+        <div class="work-meta">
+          <div class="work-tags">
+            <span class="badge badge--live">Live</span>
+            <span class="work-tag">Shopify</span>
+            <span class="work-tag">Verkkokauppa</span>
+          </div>
+          <h3>Jensai</h3>
+          <p>Meikkituotteita myyvä verkkokauppa, rakennettu Shopifylla. Tuotteet, maksutavat ja mobiilioptimoitu ostopolku valmiina myyntiin.</p>
+          <a href="https://www.jensai.fi" target="_blank" rel="noopener" class="work-link">
+            Avaa sivusto
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+              <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- CTA-kortti -->
+      <div class="work-card work-card--cta reveal" style="--delay:.3s">
+        <p class="cta-eyebrow">Seuraavaksi</p>
+        <h3>Seuraava projekti voisi olla sinun.</h3>
+        <p>Kerro ideasi — palaamme 24 tunnin sisällä tarjouksella.</p>
+        <a href="#yhteystiedot" class="btn btn-blue">Ota yhteyttä</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     HINNOITTELU
+     ============================================================ -->
+<section class="section" id="hinnoittelu">
+  <div class="container">
+
+    <div class="section-header reveal">
+      <p class="eyebrow">Hinnoittelu</p>
+      <h2>Selkeät hinnat</h2>
+      <p class="section-sub">Ei piilokustannuksia, ei yllätyksiä.</p>
+    </div>
+
+    <!-- MUOKKAA: Nämä hinnat ovat esimerkkejä — päivitä vastaamaan todellisia hintojasi ennen julkaisua -->
+    <div class="pricing-grid">
+
+      <div class="price-card reveal">
+        <div class="price-type">Kertatoteutus</div>
+        <!-- MUOKKAA: hinta -->
+        <div class="price-value">alk. 690 <span>€</span></div>
+        <ul class="price-features">
+          <li>Räätälöity kotisivu</li>
+          <li>Mobiiliystävällinen</li>
+          <li>SEO-perusteet</li>
+          <li>Yhteydenottolomake</li>
+          <li>1 kk jälkituki</li>
+        </ul>
+        <a href="#yhteystiedot" class="btn btn-dark">Pyydä tarjous</a>
+      </div>
+
+      <div class="price-card price-card--featured reveal" style="--delay:.1s">
+        <div class="price-type">Ylläpito</div>
+        <!-- MUOKKAA: hinta -->
+        <div class="price-value">alk. 29 <span>€/kk</span></div>
+        <ul class="price-features">
+          <li>Sisältöpäivitykset</li>
+          <li>Tietoturva &amp; päivitykset</li>
+          <li>Tekninen tuki</li>
+          <li>Kuukausiraportti</li>
+          <li>Prioriteettivastaus</li>
+        </ul>
+        <a href="#yhteystiedot" class="btn btn-blue">Ota yhteyttä</a>
+      </div>
+
+    </div>
+
+    <!-- MUOKKAA: poista tai muokkaa tätä huomautusta -->
+    <p class="pricing-note reveal">
+      Hinnat ovat suuntaa-antavia — pyydä räätälöity tarjous projektillesi.
+    </p>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     YHTEYSTIEDOT
+     ============================================================ -->
+<section class="section section-dark" id="yhteystiedot">
+  <div class="container contact-wrap">
+    <p class="eyebrow eyebrow--light reveal">Ota yhteyttä</p>
+    <h2 class="contact-heading c-light reveal">Kerro projektistasi.</h2>
+    <p class="contact-sub c-dim reveal">Vastaamme 24 tunnin sisällä arkisin.</p>
+    <a href="mailto:mavastudiosinfo@gmail.com" class="contact-email reveal">
+      mavastudiosinfo@gmail.com
+    </a>
+    <p class="contact-sig reveal">Valtteri &amp; Max — Mava Studios</p>
+  </div>
+</section>
+
+</main>
+
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="#" class="wordmark footer-wordmark" aria-label="Mava Studios etusivulle">
+      <img src="assets/logo-light.svg" class="wordmark-logo" alt="" aria-hidden="true" width="28" height="28">
+      Mava Studios
+    </a>
+    <p class="footer-copy">© 2026 Mava Studios · Helsinki</p>
+  </div>
+</footer>
+
+
+<script src="js/main.js"></script>
+<script src="js/nav.js"></script>
+</body>
+</html>

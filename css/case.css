@@ -1,0 +1,300 @@
+/* ============================================================
+   MAVA STUDIOS — case.css
+   Case-sivujen lisätyylit — täydentää style.css:ää
+   ============================================================ */
+
+/* ── AKTIIVINEN NAV-LINKKI ── */
+.nav-active {
+  color: var(--dark) !important;
+  font-weight: 700 !important;
+  position: relative;
+}
+.nav-active::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--blue);
+  border-radius: 1px;
+}
+
+
+/* ── CASE HERO ── */
+.case-hero {
+  padding-top: calc(var(--header-h) + 60px);
+  padding-bottom: 0;
+}
+
+.case-lead {
+  font-size: 1.1rem;
+  color: var(--muted);
+  line-height: 1.72;
+  margin-bottom: 36px;
+  max-width: 500px;
+}
+
+.case-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+
+/* ── BROWSER MOCKUP ── */
+.case-mockup-section {
+  padding-top: 64px;
+}
+
+.browser-mockup {
+  border: 1.5px solid var(--hairline);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow:
+    0 2px 8px rgba(22,22,28,.04),
+    0 24px 64px rgba(22,22,28,.10);
+}
+
+.browser-chrome {
+  background: var(--paper);
+  border-bottom: 1.5px solid var(--hairline);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.browser-dots {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.browser-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+.browser-dot--red   { background: #f87171; }
+.browser-dot--yellow{ background: #fbbf24; }
+.browser-dot--green { background: #34d399; }
+
+.browser-url {
+  flex: 1;
+  background: var(--white);
+  border: 1px solid var(--hairline);
+  border-radius: 4px;
+  padding: 5px 14px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--muted);
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.browser-viewport {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  position: relative;
+  background: var(--paper);
+}
+.browser-viewport img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.browser-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  background: var(--paper);
+}
+.browser-placeholder-name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.8rem, 5vw, 3.8rem);
+  color: var(--hairline);
+  letter-spacing: -0.03em;
+  text-align: center;
+}
+.browser-placeholder-hint {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--hairline);
+  border: 1px dashed var(--hairline);
+  padding: 6px 14px;
+  border-radius: 2px;
+  letter-spacing: 0.04em;
+}
+
+
+/* ── HAASTE / RATKAISU / LOPPUTULOS ── */
+.csr-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.csr-card {
+  border-top: 2px solid var(--blue);
+  padding-top: 22px;
+}
+
+.csr-num {
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 15px;
+}
+
+.csr-card h3 {
+  font-size: 1.08rem;
+  margin-bottom: 13px;
+}
+
+.csr-card p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: none;
+}
+
+
+/* ── TILASTOT ── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1.5px solid var(--hairline);
+  margin-top: 72px;
+}
+
+.stat-item {
+  padding: 30px 32px;
+  border-right: 1.5px solid var(--hairline);
+  text-align: center;
+}
+.stat-item:last-child { border-right: none; }
+
+.stat-value {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 2.2rem;
+  color: var(--dark);
+  letter-spacing: -0.025em;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+
+/* ── SEURAAVA PROJEKTI ── */
+.case-next {
+  padding-block: 80px;
+}
+
+.case-next-inner { max-width: 860px; }
+
+.case-next-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: rgba(252,251,248,.3);
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.case-next-label::before {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--blue);
+  flex-shrink: 0;
+}
+
+.case-next-link {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.4rem, 7vw, 4.8rem);
+  letter-spacing: -0.03em;
+  line-height: 1.06;
+  color: var(--white);
+  text-decoration: none;
+  margin-bottom: 12px;
+  transition: color .18s;
+}
+.case-next-link:hover { color: var(--blue); }
+
+.case-next-sub {
+  font-size: 0.9rem;
+  color: rgba(252,251,248,.35);
+  font-family: var(--font-mono);
+  max-width: none;
+}
+
+
+/* ── BREADCRUMB / TAKAISIN-LINKKI ── */
+.case-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  text-decoration: none;
+  margin-bottom: 32px;
+  transition: color .15s;
+}
+.case-back:hover { color: var(--blue); }
+.case-back svg { flex-shrink: 0; }
+
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .stats-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 860px) {
+  .csr-grid { grid-template-columns: 1fr; gap: 28px; }
+  .stats-grid { grid-template-columns: 1fr; }
+  .stat-item { border-right: none; border-bottom: 1.5px solid var(--hairline); }
+  .stat-item:last-child { border-bottom: none; }
+  .case-next { padding-block: 60px; }
+}
+
+@media (max-width: 600px) {
+  .case-hero {
+    padding-top: calc(var(--header-h) + 40px);
+  }
+  .case-hero-actions { flex-direction: column; }
+  .case-hero-actions .btn { width: 100%; justify-content: center; }
+  .browser-dot { display: none; }
+  .browser-chrome { padding: 10px 14px; }
+}
